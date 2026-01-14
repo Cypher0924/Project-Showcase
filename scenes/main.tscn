@@ -166,6 +166,7 @@ texture = ExtResource("8_pm3ni")
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_c6pm6"]
 texture = ExtResource("9_y6deb")
 0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5he1u"]
 texture = ExtResource("10_og1vs")
@@ -251,6 +252,7 @@ texture = ExtResource("15_fv21b")
 0:0/0 = 0
 
 [sub_resource type="TileSet" id="TileSet_o5qli"]
+physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_tel4y")
 sources/1 = SubResource("TileSetAtlasSource_qkpxi")
 sources/2 = SubResource("TileSetAtlasSource_pibwh")

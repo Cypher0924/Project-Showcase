@@ -831,7 +831,7 @@ script = ExtResource("1_qlg0r")
 position = Vector2(0.5, -9)
 sprite_frames = SubResource("SpriteFrames_pf23h")
 animation = &"idle_down"
-frame_progress = 0.3212186
+frame_progress = 0.20047505
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 position = Vector2(0, -6)
