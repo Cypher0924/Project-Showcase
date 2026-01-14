@@ -1,8 +1,8 @@
 [gd_scene load_steps=104 format=3 uid="uid://b8xey4ammbtrt"]
 
 [ext_resource type="Texture2D" uid="uid://8xgcwlcckot5" path="res://assets/Player/Player.png" id="1_g2els"]
-[ext_resource type="Texture2D" uid="uid://daw22yrac3nio" path="res://assets/Player/Playerf.png" id="2_qhqgy"]
-[ext_resource type="Texture2D" path="res://assets/Player/Player-for-left_idle.png" id="2_qlg0r"]
+[ext_resource type="Script" uid="uid://d21xhvrbyrsh5" path="res://scripts/player.gd" id="1_qlg0r"]
+[ext_resource type="Texture2D" uid="uid://bopf6jmce6qdu" path="res://assets/Player/Player-left-actions.png" id="2_qlg0r"]
 [ext_resource type="Texture2D" uid="uid://cyndm5kd645p2" path="res://assets/Player/Player_Actions.png" id="3_tuyoq"]
 [ext_resource type="Texture2D" uid="uid://eqhp2uxqh0wq" path="res://assets/Player/Player_Actions_left.png" id="4_fjrip"]
 
@@ -127,27 +127,27 @@ atlas = ExtResource("1_g2els")
 region = Rect2(160, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_y4r1p"]
-atlas = ExtResource("2_qhqgy")
+atlas = ExtResource("2_qlg0r")
 region = Rect2(160, 32, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_d2wvv"]
-atlas = ExtResource("2_qhqgy")
+atlas = ExtResource("2_qlg0r")
 region = Rect2(128, 32, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_3v2ag"]
-atlas = ExtResource("2_qhqgy")
+atlas = ExtResource("2_qlg0r")
 region = Rect2(96, 32, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_jej6c"]
-atlas = ExtResource("2_qhqgy")
+atlas = ExtResource("2_qlg0r")
 region = Rect2(64, 32, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_f1ej7"]
-atlas = ExtResource("2_qhqgy")
+atlas = ExtResource("2_qlg0r")
 region = Rect2(32, 32, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_oprun"]
-atlas = ExtResource("2_qhqgy")
+atlas = ExtResource("2_qlg0r")
 region = Rect2(0, 32, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_a8ls1"]
@@ -825,12 +825,13 @@ animations = [{
 radius = 4.0
 
 [node name="player" type="CharacterBody2D"]
+script = ExtResource("1_qlg0r")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
 position = Vector2(0.5, -9)
 sprite_frames = SubResource("SpriteFrames_pf23h")
 animation = &"idle_down"
-frame_progress = 0.5306579
+frame_progress = 0.3212186
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 position = Vector2(0, -6)
