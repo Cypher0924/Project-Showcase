@@ -1,4 +1,4 @@
-[gd_scene load_steps=103 format=3 uid="uid://b8xey4ammbtrt"]
+[gd_scene load_steps=104 format=3 uid="uid://b8xey4ammbtrt"]
 
 [ext_resource type="Texture2D" uid="uid://8xgcwlcckot5" path="res://assets/Player/Player.png" id="1_g2els"]
 [ext_resource type="Texture2D" uid="uid://daw22yrac3nio" path="res://assets/Player/Playerf.png" id="2_qhqgy"]
@@ -821,9 +821,17 @@ animations = [{
 "speed": 2.0
 }]
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_qlg0r"]
+radius = 4.0
+
 [node name="player" type="CharacterBody2D"]
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(0.5, -9)
 sprite_frames = SubResource("SpriteFrames_pf23h")
-animation = &"water_left"
-frame_progress = 0.12796168
+animation = &"idle_down"
+frame_progress = 0.5306579
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -6)
+shape = SubResource("CircleShape2D_qlg0r")
