@@ -1,17 +1,283 @@
-[gd_scene load_steps=3 format=3 uid="uid://ceg6mf2orw6iv"]
+[gd_scene load_steps=33 format=3 uid="uid://ceg6mf2orw6iv"]
 
+[ext_resource type="Texture2D" uid="uid://cocfekijhpnh1" path="res://assets/Tiles/Beach_Tile.png" id="1_jbj1t"]
 [ext_resource type="PackedScene" uid="uid://b8xey4ammbtrt" path="res://scenes/player.tscn" id="1_o5qli"]
+[ext_resource type="Texture2D" uid="uid://blmmjfnj32pt2" path="res://assets/Tiles/Cliff_Tile.png" id="2_muem4"]
+[ext_resource type="Texture2D" uid="uid://dhwjno1b70t6l" path="res://assets/Outdoor decoration/Fences.png" id="3_dp3eg"]
+[ext_resource type="Texture2D" uid="uid://cffkqsqcp7ifp" path="res://assets/Outdoor decoration/House_1_Wood_Base_Blue.png" id="4_0ld40"]
+[ext_resource type="Texture2D" uid="uid://bpfe0mbiyn8ie" path="res://assets/Outdoor decoration/Oak_Tree.png" id="5_gqmmt"]
+[ext_resource type="Texture2D" uid="uid://b8qotu0a88owe" path="res://assets/Outdoor decoration/Oak_Tree_Small.png" id="6_yc10j"]
+[ext_resource type="Texture2D" uid="uid://dcxi24r46l286" path="res://assets/Outdoor decoration/Outdoor_Decor_Free.png" id="7_jscy8"]
+[ext_resource type="Texture2D" uid="uid://cqm5h3jsq126m" path="res://assets/Tiles/FarmLand_Tile.png" id="8_pm3ni"]
+[ext_resource type="Texture2D" uid="uid://dctcs5gcvf4bq" path="res://assets/Tiles/Grass_Middle.png" id="9_y6deb"]
+[ext_resource type="Texture2D" uid="uid://dffikw1wqxhvs" path="res://assets/Tiles/Path_Middle.png" id="10_og1vs"]
+[ext_resource type="Texture2D" uid="uid://7ltyxub2f7a6" path="res://assets/Tiles/Path_Tile.png" id="11_2wyq8"]
+[ext_resource type="Texture2D" uid="uid://wuk27jq20ajt" path="res://assets/Tiles/Water_Middle.png" id="12_vxglm"]
+[ext_resource type="Texture2D" uid="uid://bds553oj46tw3" path="res://assets/Tiles/Water_Tile.png" id="13_2f3dj"]
+[ext_resource type="Texture2D" uid="uid://cu1hsyvptfbkf" path="res://assets/Outdoor decoration/Bridge_Wood.png" id="14_yq6so"]
+[ext_resource type="Texture2D" uid="uid://hnt1vk4ycihh" path="res://assets/Outdoor decoration/Chest.png" id="15_fv21b"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tel4y"]
+texture = ExtResource("1_jbj1t")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qkpxi"]
+texture = ExtResource("2_muem4")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5q0nq"]
+texture = ExtResource("3_dp3eg")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dgi5k"]
+texture = ExtResource("4_0ld40")
+0:0/size_in_atlas = Vector2i(6, 8)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_j8jky"]
+texture = ExtResource("5_gqmmt")
+0:0/size_in_atlas = Vector2i(4, 5)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_kmb1v"]
+texture = ExtResource("6_yc10j")
+4:0/size_in_atlas = Vector2i(2, 2)
+4:0/0 = 0
+2:0/size_in_atlas = Vector2i(2, 3)
+2:0/0 = 0
+0:1/size_in_atlas = Vector2i(2, 2)
+0:1/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_fuf3a"]
+texture = ExtResource("7_jscy8")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+6:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+2:7/0 = 0
+0:8/0 = 0
+1:8/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+0:9/0 = 0
+1:9/0 = 0
+2:9/0 = 0
+3:9/0 = 0
+0:10/0 = 0
+1:10/0 = 0
+2:10/0 = 0
+3:10/0 = 0
+0:11/0 = 0
+1:11/0 = 0
+2:11/0 = 0
+3:11/0 = 0
+0:7/size_in_atlas = Vector2i(2, 1)
+0:7/0 = 0
+4:4/size_in_atlas = Vector2i(1, 3)
+4:4/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_pibwh"]
+texture = ExtResource("8_pm3ni")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_c6pm6"]
+texture = ExtResource("9_y6deb")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5he1u"]
+texture = ExtResource("10_og1vs")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5poiv"]
+texture = ExtResource("11_2wyq8")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_2cjbq"]
+texture = ExtResource("12_vxglm")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_chjal"]
+texture = ExtResource("13_2f3dj")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_cjqg0"]
+texture = ExtResource("14_yq6so")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+8:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+8:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+8:3/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vchkt"]
+texture = ExtResource("15_fv21b")
+0:0/0 = 0
 
 [sub_resource type="TileSet" id="TileSet_o5qli"]
+sources/0 = SubResource("TileSetAtlasSource_tel4y")
+sources/1 = SubResource("TileSetAtlasSource_qkpxi")
+sources/2 = SubResource("TileSetAtlasSource_pibwh")
+sources/3 = SubResource("TileSetAtlasSource_c6pm6")
+sources/4 = SubResource("TileSetAtlasSource_5he1u")
+sources/5 = SubResource("TileSetAtlasSource_5poiv")
+sources/6 = SubResource("TileSetAtlasSource_2cjbq")
+sources/7 = SubResource("TileSetAtlasSource_chjal")
+sources/8 = SubResource("TileSetAtlasSource_cjqg0")
+sources/9 = SubResource("TileSetAtlasSource_vchkt")
+sources/10 = SubResource("TileSetAtlasSource_5q0nq")
+sources/11 = SubResource("TileSetAtlasSource_dgi5k")
+sources/12 = SubResource("TileSetAtlasSource_j8jky")
+sources/13 = SubResource("TileSetAtlasSource_kmb1v")
+sources/14 = SubResource("TileSetAtlasSource_fuf3a")
 
 [node name="Main" type="Node2D"]
 
 [node name="TileMap" type="TileMap" parent="."]
 tile_set = SubResource("TileSet_o5qli")
 format = 2
+layer_0/name = "Floor"
+layer_0/tile_data = PackedInt32Array(-196615, 3, 0, -196614, 3, 0, -196613, 3, 0, -196612, 3, 0, -196611, 3, 0, -196610, 3, 0, -196609, 3, 0, -131073, 3, 0, -196608, 3, 0, -196607, 3, 0, -131074, 3, 0, -131075, 3, 0, -131076, 3, 0, -131077, 3, 0, -196606, 3, 0, -196605, 3, 0, -262144, 3, 0, -262143, 3, 0, -262142, 3, 0, -262141, 3, 0, -262140, 3, 0, -262139, 3, 0, -262138, 3, 0, -327675, 3, 0, -327676, 3, 0, -327677, 3, 0, -327678, 3, 0, -327679, 3, 0, -327680, 3, 0, -262145, 3, 0, -262146, 3, 0, -262147, 3, 0, -262148, 3, 0, -262149, 3, 0, -262150, 3, 0, -262151, 3, 0, -327674, 3, 0, -327673, 3, 0, -262152, 3, 0, -196616, 3, 0, -131080, 3, 0, -65544, 3, 0, -8, 3, 0, 65528, 3, 0, 131064, 3, 0, 196600, 3, 0, 262136, 3, 0, 262137, 3, 0, 262138, 3, 0, 262139, 3, 0, 262140, 3, 0, 262141, 3, 0, 262142, 3, 0, 262143, 3, 0, 196608, 3, 0, 196609, 3, 0, 196610, 3, 0, 196611, 3, 0, 196612, 3, 0, 196613, 3, 0, 196614, 3, 0, 196615, 3, 0, 131079, 3, 0, 65543, 3, 0, 7, 3, 0, -65529, 3, 0, -131065, 3, 0, -196601, 3, 0, -262137, 3, 0, -196602, 3, 0, -196603, 3, 0, -196604, 3, 0, -131078, 3, 0, -131079, 3, 0, -65543, 3, 0, -65542, 3, 0, -6, 3, 0, -5, 3, 0, -65541, 3, 0, -65540, 3, 0, -65539, 3, 0, -65538, 3, 0, -65537, 3, 0, -131072, 3, 0, -131071, 3, 0, -131070, 3, 0, -131069, 3, 0, -131068, 3, 0, -131067, 3, 0, -7, 3, 0, 65529, 3, 0, 65530, 3, 0, 65531, 3, 0, 65532, 3, 0, -3, 3, 0, -2, 3, 0, -1, 3, 0, -65536, 3, 0, -65535, 3, 0, -65534, 3, 0, -65533, 3, 0, -65532, 3, 0, -65531, 3, 0, -65530, 3, 0, -131066, 3, 0, 5, 3, 0, 4, 3, 0, 3, 3, 0, 2, 3, 0, 1, 3, 0, -4, 3, 0, 131068, 3, 0, 131067, 3, 0, 131066, 3, 0, 131065, 3, 0, 196601, 3, 0, 196602, 3, 0, 196603, 3, 0, 196604, 3, 0, 196605, 3, 0, 131069, 3, 0, 131070, 3, 0, 131071, 3, 0, 65535, 3, 0, 65534, 3, 0, 65533, 3, 0, 0, 3, 0, 65536, 3, 0, 131072, 3, 0, 196607, 3, 0, 131073, 3, 0, 131074, 3, 0, 131075, 3, 0, 65539, 3, 0, 65538, 3, 0, 65537, 3, 0, 196606, 3, 0, 131076, 3, 0, 65540, 3, 0, 65541, 3, 0, 6, 3, 0, 65542, 3, 0, 131078, 3, 0, 131077, 3, 0)
 
 [node name="player" parent="." instance=ExtResource("1_o5qli")]
 
 [node name="Camera2D" type="Camera2D" parent="player"]
+position = Vector2(0, -6)
 zoom = Vector2(5, 5)
 position_smoothing_enabled = true
